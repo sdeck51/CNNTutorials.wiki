@@ -1,1 +1,1 @@
-Welcome to the CNNTutorials wiki!
+Welcome to the CNNTutorials!
